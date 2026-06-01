@@ -1,0 +1,6 @@
+{
+  "name": "WAROHATHUN NI'MAH",
+  "description": "Premium HUD Glassmorphism Fintech app for household financial management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
